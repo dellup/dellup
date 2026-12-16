@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Java Developer
 --------------
 
-3rd year student of ITMO University with a degree in programming in information and communication Systems, Faculty of Applied Informatics.
+4rd year student of ITMO University with a degree in programming in information and communication Systems, Faculty of Applied Informatics.
 
 A year of freelance work experience as a web developer, about three years of experience as a computer science tutor.
 
